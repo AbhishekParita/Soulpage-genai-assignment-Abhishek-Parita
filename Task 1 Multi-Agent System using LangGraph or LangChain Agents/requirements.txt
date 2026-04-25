@@ -1,0 +1,7 @@
+langchain
+langchain-community
+langchain-huggingface
+huggingface_hub
+python-dotenv
+duckduckgo-search
+ddgs

@@ -1,0 +1,17 @@
+# Ignore all virtual environments
+**/.venv/
+**/venv/
+
+# Ignore Python cache
+**/__pycache__/
+**/*.pyc
+
+# Ignore local environment variables (API Keys)
+**/.env
+
+# Ignore large documentation or temp docs if not needed
+**/docs/
+
+# Optional: If you don't want to track your prep notes/scripts
+INTERVIEW_PREP.md
+VIDEO_DEMO_SCRIPT.md
